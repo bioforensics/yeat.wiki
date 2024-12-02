@@ -1,9 +1,7 @@
 Before running the test suite, download the necessary test data by executing the following make commands:
 
 ```
-make hifidata
-make nanodata
-make metadata
+make testdata
 ```
 
 Once the test data is downloaded, users can run various `make` commands to execute tests based on their changes:
