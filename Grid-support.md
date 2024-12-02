@@ -1,6 +1,6 @@
 ## DRMAA
 
-To use DRMAA with YEAT, install the DRMAA Python bindings, set up the necessary environment variables, and append grid flags to the YEAT command.
+To use DRMAA with YEAT, install the DRMAA Python bindings, set up the necessary environment variables, and append [grid flags](#grid_flags) to the YEAT command.
 
 **Note:** This has been tested only with **SGE**.
 
@@ -16,7 +16,7 @@ export SGE_CELL=default
 
 ## SLURM
 
-To use **SLURM** with YEAT, set the required environment variables and append the grid flags.
+To use **SLURM** with YEAT, set the required environment variables and append the [grid flags](#grid_flags).
 
 ```
 # Set environment variables
@@ -24,7 +24,7 @@ export NFSTMP=$HOME/gridtest
 export LD_LIBRARY_PATH=/lib
 ```
 
-## Grid flags
+## <a id="grid_flags"></a>Grid flags
 
 ```
 grid configuration:
