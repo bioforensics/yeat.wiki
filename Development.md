@@ -1,6 +1,4 @@
-## Running PacBio Hifi and Nanopore-Reads Tests For Developers
-
-Before running the test suite, download the test data by calling the following make commands.
+Before running the test suite, download the necessary test data by executing the following make commands:
 
 ```
 make hifidata
@@ -8,9 +6,10 @@ make nanodata
 make metadata
 ```
 
-Users can then execute various make commands to test the code before making a commit.
+Once the test data is downloaded, users can run various `make` commands to execute tests based on their changes:
 
 ```
+#===== development tasks =====#
 test:        run only short-running automated tests
 testlong:    run only long-running automated tests
 testillumina:run only Illumina short-read automated tests
@@ -23,7 +22,10 @@ testgrid:    run only grid required automated tests
 testall:     run all tests but Bandage, Linux, and grid required tests
 ```
 
+Before pushing any changes, users can automatically format their code using Python's code formatter, **Black**:
+
 ```
+#===== development tasks =====#
 style:       check code style vs Black
 format:      autoformat Python code
 hooks:       deploy git pre-commit hooks for development
