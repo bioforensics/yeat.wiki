@@ -1,4 +1,4 @@
-Currently, the only algorithm that supports hybrid assembly in YEAT is `Unicycler. To enable this mode, make the following modifications to the configuration file:
+Currently, the only algorithm that supports hybrid assembly in YEAT is `Unicycler`. To enable this mode, make the following modifications to the configuration file:
 
 ## Instructions
 
