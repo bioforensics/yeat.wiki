@@ -1,4 +1,4 @@
-## Installation (for Linux only)
+## Installation (Linux only)
 
 ```
 git clone https://github.com/bioforensics/yeat.git
