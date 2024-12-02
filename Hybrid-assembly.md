@@ -1,6 +1,6 @@
 Currently, the only algorithm in YEAT that supports hybrid assembly is `Unicycler`. To enable this mode, make the following changes to the configuration file:
 
-1. Add two read types to a sample:
+1. Add two types of reads to the sample:
     - Paired-end reads
     - Any type of long read
 2. Set the Unicycler assembly `"mode"` to `"hybrid"`.
