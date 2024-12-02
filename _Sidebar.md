@@ -3,4 +3,4 @@
 * Settings:
     * [Hybrid assembly](https://github.com/bioforensics/yeat/wiki/Hybrid-assembly)
     * [Grid support](https://github.com/bioforensics/yeat/wiki/Grid-support)
-* [Developers](https://github.com/bioforensics/yeat/wiki/Developers)
+* [Development](https://github.com/bioforensics/yeat/wiki/Development)
