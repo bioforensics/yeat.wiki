@@ -1,21 +1,30 @@
-To run YEAT with DRMAA, install DRMAA python bindings, set up environment variables, and append grid flags to the YEAT command. (Note: This has only been tested with SGE.)
+## DRMAA
+
+To use DRMAA with YEAT, install the DRMAA Python bindings, set up the necessary environment variables, and append grid flags to the YEAT command.
+
+**Note:** This has been tested only with **SGE**.
 
 ```
 # Install DRMAA python bindings
 conda install drmaa
+
 # Set environment variables
 export DRMAA_LIBRARY_PATH=/usr/lib/libdrmaa.so.1.0
 export SGE_ROOT=/path/to/qsub/bin
 export SGE_CELL=default
 ```
 
-To run YEAT with SLURM, set up environment variables and append grid flags to the YEAT command.
+## SLURM
+
+To use **SLURM** with YEAT, set the required environment variables and append the grid flags.
 
 ```
 # Set environment variables
 export NFSTMP=$HOME/gridtest
 export LD_LIBRARY_PATH=/lib
 ```
+
+## Grid flags
 
 ```
 grid configuration:
