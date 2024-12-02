@@ -1,5 +1,3 @@
-
-
 ## Installation (for Linux only)
 
 ```
@@ -15,5 +13,12 @@ pip install .
 ## Usage
 
 ```
-just-yeat-it --outdir {path} {read1} {read2}
+yeat-auto short_reads --files {short_read1} {short_read2} > config.cfg
+yeat --outdir {path} config.cfg
+```
+
+Run a simple YEAT job without a configuration file for paired-end reads ***only***:
+
+```
+just-yeat-it --outdir {path} {short_read1} {short_read2}
 ```
