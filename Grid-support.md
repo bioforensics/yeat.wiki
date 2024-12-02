@@ -1,5 +1,3 @@
-### Running YEAT on the grid
-
 To run YEAT with DRMAA, install DRMAA python bindings, set up environment variables, and append grid flags to the YEAT command. (Note: This has only been tested with SGE.)
 
 ```
