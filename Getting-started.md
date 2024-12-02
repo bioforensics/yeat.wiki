@@ -10,9 +10,9 @@ conda activate yeat
 pip install .
 ```
 
-Users on other operating systems, such as macOS, will need to manually install a few packages by building them from source, as not all required packages are available via Anaconda.
+Users on other operating systems, such as macOS, will need to manually install a few packages by building them from source, as not all required packages are available via Anaconda. See instructions [here]().
 
-### Bandage
+## Bandage
 
 In order to run [`Bandage`](https://github.com/rrwick/Bandage) in YEAT's workflow, users will need to manually download the pre-built binaries files [here](https://rrwick.github.io/Bandage/) or build it from the source code [here](https://github.com/rrwick/Bandage). Instructions for building Bandage from the source code can be found [here](https://github.com/rrwick/Bandage#building-from-source).
 
