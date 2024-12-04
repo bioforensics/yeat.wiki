@@ -20,7 +20,8 @@ Users on operating systems other than Linux (e.g., macOS) will need to manually 
 ## Usage
 
 ```
-yeat-auto short_reads --files {short_read1} {short_read2} > config.cfg
+yeat-auto {sample names} --seq-path {path to dir with Fastq files} > config.cfg
+# Check and edit config.cfg before proceeding
 yeat --outdir {path} config.cfg
 ```
 
