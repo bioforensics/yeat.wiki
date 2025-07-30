@@ -4,8 +4,8 @@
 git clone https://github.com/bioforensics/yeat.git
 cd yeat
 conda env create -f environment.yml
-conda create -n yeat-velvet -c bioconda "perl-velvetoptimiser" -y
-conda create -n yeat-metamdbg -c bioconda "metamdbg" -y
+conda create -n yeat-velvet -c bioconda perl-velvetoptimiser -y
+conda create -n yeat-metamdbg -c bioconda metamdbg -y
 conda activate yeat
 pip install .
 ```
