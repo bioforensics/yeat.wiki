@@ -4,12 +4,9 @@
 git clone https://github.com/bioforensics/yeat.git
 cd yeat
 conda env create -f environment.yml
-conda create -n yeat-velvet -c bioconda "perl-velvetoptimiser>=2.2" -y
+conda create -n yeat-velvet -c bioconda "perl-velvetoptimiser" -y
+conda create -n yeat-metamdbg -c bioconda "metamdbg" -y
 conda activate yeat
-
-# Linux only; Bandage and MetaMDBG must be installed manually on macOS
-conda install -c bioconda "bandage>=0.8" "metamdbg>=1.0" -y
-
 pip install .
 ```
 
