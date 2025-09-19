@@ -10,7 +10,6 @@ Currently, the only algorithm in YEAT that supports hybrid assembly is `Unicycle
 [samples.hybrid_Shigella_sonnei_53G]
 illumina = "yeat/tests/data/short_reads_?.fastq.gz"
 pacbio_hifi = "yeat/tests/data/long_reads_high_depth.fastq.gz"
-skip_filter = true
 
 [assemblers.unicycler_default]
 algorithm = "unicycler"
