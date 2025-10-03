@@ -19,7 +19,7 @@ YEAT (**Y**our **E**verday **A**ssembly **T**ool) is a platform designed for end
 
 **Notes on Hybrid Mode Support:**
 
-- **Spades**: Can run in hybrid mode, but **only** when paired-end Illumina reads are provided. It does not support hybrid assembly with single-end reads, and cannot assemble with long reads alone.
+- **Spades**: Can run in hybrid mode, but only when paired-end Illumina reads are provided. It does not support hybrid assembly with single-end reads, and cannot assemble with long reads alone.
 - **Unicycler**: Supports hybrid assemblies using either paired or single-end Illumina reads, in combination with long reads (e.g., ONT or PacBio). Offers flexible input options for hybrid mode.
 - **Verkko**: Can run in hybrid mode when any long-read data (e.g., PacBio HiFi or ONT) is combined with ONT ultralong reads. ONT ultralong is required to trigger hybrid mode behavior.
 
