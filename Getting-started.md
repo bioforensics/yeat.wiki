@@ -4,12 +4,19 @@
 git clone https://github.com/bioforensics/yeat.git
 cd yeat
 conda env create -f environment.yml
-conda create -n yeat-megahit "megahit=1.2.9=hfbae3c0_0"
 conda create -n yeat-verkko "verkko>=2.2" "pulp=2.7"
 conda activate yeat
 pip install .
+```
 
+MacOS
+```
+conda create -n yeat-megahit "megahit=1.2.9=hfbae3c0_0"
+```
 
+Linux
+```
+conda create -n yeat-megahit "megahit>=1.2"
 ```
 
 ## Usage
