@@ -12,11 +12,16 @@ pip install .
 MacOS
 ```
 conda create -n yeat-megahit "megahit=1.2.9=hfbae3c0_0"
+conda create -n yeat-myloasm rust cmake pkg-config
+git clone https://github.com/bluenote-1577/myloasm --recurse-submodules  
+cd myloasm
+CARGO_INSTALL_ROOT="$CONDA_PREFIX" cargo install --path .
 ```
 
 Linux
 ```
 conda create -n yeat-megahit "megahit>=1.2"
+conda create -n yeat-myloasm "myloasm>=0.2"
 ```
 
 ## Usage
