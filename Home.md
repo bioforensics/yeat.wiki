@@ -2,11 +2,26 @@
 
 YEAT (**Y**our **E**verday **A**ssembly **T**ool) is a platform designed for end-to-end processing of genome assemblies with support for multiple technologies and read types (both short and long). It utilizes a Snakemake workflow to orchestrate data quality control, execution of one or more assembly algorithms, post-assembly quality control, and visualization. YEAT can be configured for one or more samples, one or more assembly algorithms per sample, and one or more parameter sets per algorithm. Deployment in an HPC environment can accelerate workflow processing by executing independent tasks in parallel.
 
-| Read Types  | Supported Algorithms |
-| ------------- | ------------- |
-| illumina  | spades, megahit, unicycler, penguin |
-| pacbio_hifi | flye, canu, hifiasm, hifiasm_meta, unicycler, metamdbg |
-| ont_{simplex\|duplex} | flye, canu, hifiasm, hifiasm_meta, unicycler, metamdbg |
+**Table: Assembly algorithm compatibility with different read types and hybrid mode support**
+
+| Assembler       | Illumina (Paired) | Illumina (Single) | PacBio HiFi | ONT Simplex | ONT Duplex | ONT Ultralong | Hybrid Mode |
+|:---------------:|:-----------------:|:------------------:|:-----------:|:-----------:|:----------:|:--------------:|:-----------:|
+| spades          | ✅                | ✅                 | ✅          | ✅          | ✅         | ✅             | ✅ – Paired-end + long reads only; no long-read-only support |
+| megahit         | ✅                | ✅                 |             |             |            |                | ❌         |
+| unicycler       | ✅                | ✅                 | ✅          | ✅          | ✅         | ✅             | ✅ – Paired/single Illumina + long reads supported |
+| penguin         | ✅                | ✅                 |             |             |            |                | ❌         |
+| flye            |                   |                    | ✅          | ✅          | ✅         | ✅             | ❌         |
+| canu            |                   |                    | ✅          | ✅          | ✅         | ✅             | ❌         |
+| hifiasm         |                   |                    | ✅          | ✅          | ✅         | ✅             | ❌         |
+| hifiasm_meta    |                   |                    | ✅          | ✅          | ✅         | ✅             | ❌         |
+| metamdbg        |                   |                    | ✅          | ✅          | ✅         | ✅             | ❌         |
+| verkko          |                   |                    | ✅          | ✅          | ✅         | ✅             | ✅ – Requires any long read + ONT ultralong |
+
+**Notes on Hybrid Mode Support:**
+
+- **Spades**: Can run in hybrid mode **only** with paired-end reads. Cannot assemble with long reads alone.
+- **Unicycler**: Can perform hybrid assemblies with either paired or single-end Illumina reads **combined** with long reads.
+- **Verkko**: Can run in hybrid mode.
 
 ## References
 
@@ -19,3 +34,4 @@ YEAT (**Y**our **E**verday **A**ssembly **T**ool) is a platform designed for end
 7. <a id="reference-8"></a>Cheng, H., Asri, M., Lucas, J., Koren, S., Li, H. (2024) Scalable telomere-to-telomere assembly for diploid and polyploid genomes with double graph. *Nat Methods*, **21**:967-970. https://doi.org/10.1038/s41592-024-02269-8
 8. <a id="reference-9"></a>Feng, X., Cheng, H., Portik, D. et al. Metagenome assembly of high-fidelity long reads with hifiasm-meta. *Nat Methods* **19**, 671–674 (2022). https://doi.org/10.1038/s41592-022-01478-3
 9. <a id="reference-10"></a>Gaetan Benoit, Sebastien Raguideau, Robert James, Adam M. Phillippy, Rayan Chikhi and Christopher Quince [High-quality metagenome assembly from long accurate reads with metaMDBG](https://www.nature.com/articles/s41587-023-01983-6), Nature Biotechnology (2023).
+10. Rautiainen M, Nurk S, Walenz BP, Logsdon GA, Porubsky D, Rhie A, Eichler EE, Phillippy AM, Koren S. [Telomere-to-telomere assembly of diploid chromosomes with Verkko](https://doi.org/10.1038/s41587-023-01662-6). Nat Biotech. (2023). doi:10.1038/s41587-023-01662-6
