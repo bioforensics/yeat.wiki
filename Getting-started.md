@@ -4,7 +4,7 @@
 git clone https://github.com/bioforensics/yeat.git
 cd yeat
 conda env create -f environment.yml
-conda create -n yeat-verkko "verkko>=2.2" "pulp=2.7"
+conda create -n yeat-verkko "verkko>=2.2" pulp=2.7 python=3.11
 conda activate yeat
 pip install .
 ```
