@@ -13,7 +13,7 @@ conda create -n yeat-verkko "verkko>=2.2" pulp=2.7 python=3.11
 
 MacOS
 ```
-# Install myloasm from the source into yeat environment
+# Install myloasm from the source into the yeat environment
 git clone https://github.com/bluenote-1577/myloasm --recurse-submodules  
 cd myloasm
 CARGO_INSTALL_ROOT="$CONDA_PREFIX" cargo install --path .
