@@ -4,26 +4,30 @@
 git clone https://github.com/bioforensics/yeat.git
 cd yeat
 conda env create -f environment.yml
-conda create -n yeat-verkko "verkko>=2.2" pulp=2.7 python=3.11
 conda activate yeat
 pip install .
+
+# Create separate environment for verkko
+conda create -n yeat-verkko "verkko>=2.2" pulp=2.7 python=3.11
 ```
 
 MacOS
 ```
-conda create -n yeat-megahit "megahit=1.2.9=hfbae3c0_0"
-conda create -n yeat-myloasm rust cmake pkg-config
+# Install myloasm from the source
 git clone https://github.com/bluenote-1577/myloasm --recurse-submodules  
 cd myloasm
-conda activate yeat-myloasm
 CARGO_INSTALL_ROOT="$CONDA_PREFIX" cargo install --path .
-conda deactivate
+
+# Create separate environment for megahit
+conda create -n yeat-megahit "megahit=1.2.9=hfbae3c0_0"  
 ```
 
 Linux
 ```
+conda install "myloasm>=0.2"
+
+# Create separate environment for megahit
 conda create -n yeat-megahit "megahit>=1.2"
-conda create -n yeat-myloasm "myloasm>=0.2"
 ```
 
 ## Usage
