@@ -24,6 +24,7 @@ conda create -n yeat-megahit "megahit=1.2.9=hfbae3c0_0"
 
 Linux
 ```
+# Install myloasm directly into the yeat environment
 conda install "myloasm>=0.2"
 
 # Create separate environment for megahit
