@@ -16,6 +16,7 @@ YEAT (**Y**our **E**verday **A**ssembly **T**ool) is a platform designed for end
 | hifiasm_meta    |                   |                    | ✅          | ✅          | ✅         | ✅             | ❌         |
 | metamdbg        |                   |                    | ✅          | ✅          | ✅         | ✅             | ❌         |
 | verkko          |                   |                    | ✅          | ✅          | ✅         | ✅             | ✅ – Requires any long read + ONT ultralong |
+| myloasm        |                   |                    | ✅          | ✅          | ✅         | ✅             | ✅         |
 
 **Notes on Hybrid Mode Support:**
 
@@ -35,3 +36,4 @@ YEAT (**Y**our **E**verday **A**ssembly **T**ool) is a platform designed for end
 8. <a id="reference-9"></a>Feng, X., Cheng, H., Portik, D. et al. Metagenome assembly of high-fidelity long reads with hifiasm-meta. *Nat Methods* **19**, 671–674 (2022). https://doi.org/10.1038/s41592-022-01478-3
 9. <a id="reference-10"></a>Gaetan Benoit, Sebastien Raguideau, Robert James, Adam M. Phillippy, Rayan Chikhi and Christopher Quince [High-quality metagenome assembly from long accurate reads with metaMDBG](https://www.nature.com/articles/s41587-023-01983-6), Nature Biotechnology (2023).
 10. Rautiainen M, Nurk S, Walenz BP, Logsdon GA, Porubsky D, Rhie A, Eichler EE, Phillippy AM, Koren S. [Telomere-to-telomere assembly of diploid chromosomes with Verkko](https://doi.org/10.1038/s41587-023-01662-6). Nat Biotech. (2023). doi:10.1038/s41587-023-01662-6
+11. Jim Shaw, Maximillian Marin, and Heng Li. [High-resolution metagenome assembly for modern long reads with myloasm](https://www.biorxiv.org/content/10.1101/2025.09.05.674543v1). bioRxiv (2025).
