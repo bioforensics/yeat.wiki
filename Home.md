@@ -7,16 +7,16 @@ YEAT (**Y**our **E**verday **A**ssembly **T**ool) is a platform designed for end
 | Assembler       | Illumina (Paired) | Illumina (Single) | PacBio HiFi | ONT Simplex | ONT Duplex | ONT Ultralong | Hybrid Mode |
 |:---------------:|:-----------------:|:------------------:|:-----------:|:-----------:|:----------:|:--------------:|:-----------:|
 | spades          | ✅                | ✅                 | ✅          | ✅          | ✅         | ✅             | ✅ – Paired-end + long reads only; no long-read-only support |
-| megahit         | ✅                | ✅                 |             |             |            |                | ❌         |
+| megahit         | ✅                | ✅                 |             |             |            |                |           |
 | unicycler       | ✅                | ✅                 | ✅          | ✅          | ✅         | ✅             | ✅ – Paired/single Illumina + long reads supported |
-| penguin         | ✅                | ✅                 |             |             |            |                | ❌         |
-| flye            |                   |                    | ✅          | ✅          | ✅         | ✅             | ❌         |
-| canu            |                   |                    | ✅          | ✅          | ✅         | ✅             | ❌         |
-| hifiasm         |                   |                    | ✅          | ✅          | ✅         | ✅             | ❌         |
-| hifiasm_meta    |                   |                    | ✅          | ✅          | ✅         | ✅             | ❌         |
-| metamdbg        |                   |                    | ✅          | ✅          | ✅         | ✅             | ❌         |
+| penguin         | ✅                | ✅                 |             |             |            |                |           |
+| flye            |                   |                    | ✅          | ✅          | ✅         | ✅             |           |
+| canu            |                   |                    | ✅          | ✅          | ✅         | ✅             |           |
+| hifiasm         |                   |                    | ✅          | ✅          | ✅         | ✅             |           |
+| hifiasm_meta    |                   |                    | ✅          | ✅          | ✅         | ✅             |           |
+| metamdbg        |                   |                    | ✅          | ✅          | ✅         | ✅             |           |
 | verkko          |                   |                    | ✅          | ✅          | ✅         | ✅             | ✅ – Requires any long read + ONT ultralong |
-| myloasm        |                   |                    | ✅          | ✅          | ✅         | ✅             | ❌         |
+| myloasm        |                   |                    | ✅          | ✅          | ✅         | ✅             |           |
 
 **Notes on Hybrid Mode Support:**
 
