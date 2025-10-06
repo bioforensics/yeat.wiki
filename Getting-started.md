@@ -16,7 +16,8 @@ MacOS
 # Install myloasm from the source into the yeat environment
 git clone https://github.com/bluenote-1577/myloasm --recurse-submodules  
 cd myloasm
-CARGO_INSTALL_ROOT="$CONDA_PREFIX" cargo install --path .
+cargo build --release
+cp target/release/myloasm $CONDA_PREFIX/bin/
 
 # Create separate environment for megahit
 conda create -n yeat-megahit "megahit=1.2.9=hfbae3c0_0"  
